@@ -1,0 +1,3 @@
+build:
+  command: cargo build --target wasm32-wasip2 --release --locked
+  component_path: target/wasm32-wasip2/release/mcp_with_skills_wasm_component.wasm
